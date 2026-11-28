@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "When the Cheap Model Hides the Worst Case: Diagnosis, Limits and In-Loop Verification for Bi-Fidelity Evolutionary Minimax Optimization"
+authors:
+  - family-names: "Hassanzadeh"
+    given-names: "Hiwa"
+    email: "hiwa.ahmad@uor.edu.krd"
+    orcid: "https://orcid.org/0009-0001-2465-4880"
+    affiliation: "Department of Computer Science, University of Raparin, Ranya, Kurdistan Region, Iraq"
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://github.com/hiwa-1101/bf-minimax-hidden-worst-case"
