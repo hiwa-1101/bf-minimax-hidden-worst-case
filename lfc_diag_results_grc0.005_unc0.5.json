@@ -1,0 +1,85 @@
+{
+ "config": {
+  "designs": 200,
+  "scen": 200,
+  "workers": 31,
+  "seed": 41000,
+  "smoke": false,
+  "grc": 0.005,
+  "unc": 0.5
+ },
+ "seconds": 36.80805587768555,
+ "stability": {
+  "frac_designs_robust_LF": 0.0,
+  "frac_designs_robust_HF": 0.0,
+  "frac_LFrobust_but_HFnot": 0.0,
+  "frac_scen_nondecay_LF": 0.10343347639484979,
+  "frac_scen_nondecay_HF": 0.490450643776824
+ },
+ "LF": {
+  "VALIDITY_designs_with_LF_blowup": 166,
+  "VALIDITY_ok": false,
+  "n_design": 200,
+  "n_stable_HF": 200,
+  "C1_median_u_comp": 0.1335299698362133,
+  "C1_pass": true,
+  "C2_regret_LFdesign": 53.29550913531847,
+  "C2_tau_outer_comp": 0.08086768740426227,
+  "C2_pass": true,
+  "verdict": "CONFIRMED",
+  "u_comp_q25_q75": [
+   0.010736399936512295,
+   0.28439426082369607
+  ],
+  "frac_u_ge_10pct_comp": 0.58,
+  "median_tau_inner_comp": 0.10234020906385405,
+  "frac_hidden_comp": 0.26,
+  "median_displacement_comp": 1.0,
+  "frac_HFworst_corner_comp": 1.0,
+  "LF_design_rank_in_HF": 195
+ },
+ "LFa": {
+  "VALIDITY_designs_with_LF_blowup": 166,
+  "VALIDITY_ok": false,
+  "n_design": 200,
+  "n_stable_HF": 200,
+  "C1_median_u_comp": 0.1335299698362133,
+  "C1_pass": true,
+  "C2_regret_LFdesign": 53.29550913531847,
+  "C2_tau_outer_comp": 0.08086768740426227,
+  "C2_pass": true,
+  "verdict": "CONFIRMED",
+  "u_comp_q25_q75": [
+   0.010736399936512295,
+   0.28439426082369607
+  ],
+  "frac_u_ge_10pct_comp": 0.58,
+  "median_tau_inner_comp": 0.1269505134124559,
+  "frac_hidden_comp": 0.2,
+  "median_displacement_comp": 1.0,
+  "frac_HFworst_corner_comp": 1.0,
+  "LF_design_rank_in_HF": 195
+ },
+ "LFb": {
+  "VALIDITY_designs_with_LF_blowup": 0,
+  "VALIDITY_ok": true,
+  "n_design": 200,
+  "n_stable_HF": 200,
+  "C1_median_u_comp": 0.0,
+  "C1_pass": false,
+  "C2_regret_LFdesign": 0.0011893180214359589,
+  "C2_tau_outer_comp": 0.9804081632653062,
+  "C2_pass": false,
+  "verdict": "NOT CONFIRMED",
+  "u_comp_q25_q75": [
+   0.0,
+   0.0
+  ],
+  "frac_u_ge_10pct_comp": 0.06,
+  "median_tau_inner_comp": 0.6469957081545066,
+  "frac_hidden_comp": 0.0,
+  "median_displacement_comp": 0.0,
+  "frac_HFworst_corner_comp": 1.0,
+  "LF_design_rank_in_HF": 2
+ }
+}

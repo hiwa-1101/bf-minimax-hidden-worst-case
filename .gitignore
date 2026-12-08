@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*_smoke.json
+*_smoke.npz
+.ipynb_checkpoints/
+.venv/

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Worst-Case Misidentification in Bi-Fidelity Evolutionary Minimax Optimization: Lower Bound, In-Loop Verification and a Pre-Registered Evaluation"
+authors:
+  - family-names: "Hassanzadeh"
+    given-names: "Hiwa"
+    email: "hiwa.ahmad@uor.edu.krd"
+    orcid: "https://orcid.org/0009-0001-2465-4880"
+    affiliation: "Department of Computer Science, University of Raparin, Ranya, Kurdistan Region, Iraq"
+version: "1.1.0"
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/hiwa-1101/bf-minimax-hidden-worst-case"
